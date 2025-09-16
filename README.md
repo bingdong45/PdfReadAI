@@ -2,7 +2,9 @@
 
 A web-based reading comprehension tool that transforms complex documents into accessible, interactive learning experiences. Upload PDF or PowerPoint files and get instant AI-powered explanations or simplifications of any selected text.
 
-![Demo Screenshot](https://via.placeholder.com/800x400/667eea/white?text=PDF+Reading+Assistant)
+![Demo Screenshot]
+<img width="1512" height="841" alt="image" src="https://github.com/user-attachments/assets/f5890dbf-65e3-45f8-961a-5b47e416751c" />
+
 
 ## 🌟 Features
 
